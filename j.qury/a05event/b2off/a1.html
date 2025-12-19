@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+
+<script src="../../ulib/ujquery.js"></script>
+
+
+<script>
+   function ShowDateTime() {
+    pid.innerText=Date();
+   }
+   $(function() {
+    $('#rdoAdd').click(function(){
+        $('#').on("click", ShowDateTime);
+    }),
+    $('#rdoRemove').click(function(){btndt
+        $('#btndt').off("click");
+    })
+   });
+</script>
+
+<p id="pid"> wait....</p>
+
+<input type="button"  value="DateTime" id="btndt">
+<input type="radio" id="rdoAdd" name="ar">Add
+<input type="radio" id="rdoRemove" name="ar">Remove

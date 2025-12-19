@@ -1,0 +1,5 @@
+Sybtax
+
+$('element') .method('attribute name', attribute value')
+$('#id').mehtod('attribute name', 'attribute value')
+$('.class').mehtod('attribute name', 'attrubute value')

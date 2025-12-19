@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+
+<script src="../../ulib/ujquery.js"></script>
+
+<script>
+    $(function(){
+       $('#dvil').click(function(e){
+        var ot=$(this).text();
+        $(this).text(ot + ",monday");
+    })});
+
+</script>
+
+<div id="dvil" style="width: 100%; height: 50px; border-style: solid;">sunday</div>

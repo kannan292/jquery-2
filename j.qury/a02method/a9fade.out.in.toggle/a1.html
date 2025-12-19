@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+
+<script src="../../ulib/ujquery.js"></script>
+
+<script>
+    $(function(){
+   $('#btnFadeOut').click(function(){
+    $('#dvi1').fadeOut('slow');
+   });
+    $('#btnFadeIn').click(function(){
+    $('#dvi1').fadeIn('slow');
+   });
+    $('#btnFadeToggle').click(function(){
+    $('#dvi1').fadeToggle('fast');
+   });
+});
+</script>
+
+<div id="dvi1">Sunday</div>
+<input type="button" id="btnFadeOut" value="Fade out">
+<input type="button" id="btnFadeIn" value="Fade in">
+<input type="button" id="btnFadeToggle" value="Fade toggle">

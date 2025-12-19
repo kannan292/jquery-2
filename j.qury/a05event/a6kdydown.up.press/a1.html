@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+
+<script src="../../ulib/ujquery.js"></script>
+
+
+<script>
+    $(function(){
+        $(document).keydown(function(){
+            $('#ta1').append(Date() + ",kay down\n");
+        });
+        $(document).keyup(function(){
+            $('#ta1').append(Date() + ",kay up\n");
+        });
+        $(document).keypress(function(){
+            $('#ta1').append(Date() + ",kay press\n");
+        });
+    });
+</script>
+
+
+<textarea rows="20" cols="100" id="ta1"></textarea>

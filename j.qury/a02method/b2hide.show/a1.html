@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<script src="../../ulib/ujquery.js"></script>
+
+<script>
+    $(function(){
+        $('#btnHide').click(function(){
+            $('#dvi1').hide();
+        });
+        $('#btnShow').click(function(){
+            $('#dvi1').show();
+        });
+         $('#btnHide').click(function(){
+            $('#dvi2').hide();
+        });
+        $('#btnShow').click(function(){
+            $('#dvi2').show();
+        });
+    });
+</script>
+
+<div id="dvi1">Wednesday</div>
+<div id="dvi2">Thursday</div>
+
+<input type="button" value="Hide" id="btnHide">
+<input type="button" value="show" id="btnShow">
